@@ -3,6 +3,7 @@
 1. Log in to an existing account without password set
 1. Log in to an existing account with password set
 1. Start Telegram with account logged in
+1. Log in to an existing account. Close application. Terminate session from another official client. Restart App.
 
 ## Notifications ##
 1. Enable notifications from the Settings menu
